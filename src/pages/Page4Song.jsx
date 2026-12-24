@@ -8,7 +8,7 @@ export default function Page4Song() {
   const { songSection } = birthdayConfig;
 
   return (
-    <section className="page-stage bg-textured-burgundy" aria-label="A Song That Reminds Me of You">
+    <section className="page-stage bg-textured-burgundy" aria-label="A Song for My Mumma">
       <FloatingDecorations variant="dark" />
 
       <div className="page-container">
@@ -35,9 +35,9 @@ export default function Page4Song() {
               title={isPlaying ? 'Click to pause' : 'Click to play'}
             >
               <div className="vinyl-center-label">
-                <span>Our</span>
+                <span>For</span>
                 <span className="vinyl-spindle" />
-                <span>Song</span>
+                <span>Mumma</span>
               </div>
             </button>
           </div>

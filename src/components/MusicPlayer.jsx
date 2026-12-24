@@ -40,7 +40,7 @@ export default function MusicPlayer({ isDarkSurface }) {
             ? 'Audio unavailable'
             : isPlaying
               ? birthdayConfig.songSection.songTitle
-              : 'Play Our Song'}
+              : 'Birthday Song'}
         </span>
 
         <button

@@ -6,7 +6,7 @@ export default function Page7LetterForYou() {
   const { longLetterSection, senderName } = birthdayConfig;
 
   return (
-    <section className="page-stage bg-crumpled-burgundy" aria-label="A Letter for You">
+    <section className="page-stage bg-crumpled-burgundy" aria-label="Everything I Never Say Enough">
       <FloatingDecorations variant="dark" />
 
       <div className="page-container">

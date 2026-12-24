@@ -12,7 +12,7 @@ export default function Page2BirthdayLetter() {
       <div className="page-container">
         <div className="intro-letter-wrap">
           <h2 className="intro-letter-heading">
-            <strong>{birthdayLetter.salutationHighlight}</strong> {birthdayLetter.salutationRest}
+            <strong>{birthdayLetter.salutationHighlight}</strong> <strong>{birthdayLetter.salutationRest}</strong>
           </h2>
 
           {birthdayLetter.paragraphs.map((paragraph, index) => (

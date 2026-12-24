@@ -14,7 +14,7 @@ export default function Page8LittleThings({ onReplay }) {
   return (
     <section
       className="page-stage bg-textured-cream"
-      aria-label="The Little Things You Do That Make Me Smile"
+      aria-label="The Little Things That Make You My Favorite Person"
     >
       <FloatingDecorations variant="light" />
 

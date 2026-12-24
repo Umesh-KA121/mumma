@@ -6,7 +6,7 @@ export default function Page5Reasons() {
   const { reasonsSection } = birthdayConfig;
 
   return (
-    <section className="page-stage bg-textured-cream" aria-label="Reasons I Love You">
+    <section className="page-stage bg-textured-cream" aria-label="Six Reasons Why You Are the Best Mumma">
       <FloatingDecorations variant="light" />
 
       <div className="page-container">

@@ -30,7 +30,7 @@ export default function Page1Welcome({ onOpenGift }) {
 
               <div className="welcome-thought-bubble" aria-hidden="true">
                 <HeartIcon size={14} color="#601B1D" />
-                <span>for you</span>
+                <span>for Mumma</span>
               </div>
 
               <div className="welcome-envelope-sticker" aria-hidden="true">
@@ -53,7 +53,7 @@ export default function Page1Welcome({ onOpenGift }) {
               style={{ marginBottom: '0.5rem', animation: 'sparklePulse 3s ease-in-out infinite' }}
             />
             <h1 className="welcome-heading">{welcome.mainHeading}</h1>
-            <p className="welcome-name">{recipientName}</p>
+            <p className="welcome-name">{welcome.displayName || recipientName}</p>
             <p className="welcome-date">{birthdayDate}</p>
 
             <p className="welcome-subtitle">{welcome.subtitle}</p>
